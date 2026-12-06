@@ -1,6 +1,6 @@
 # Hackpad-1.0
 
-<img width="1667" height="783" alt="image" src="https://github.com/user-attachments/assets/6c5b4ffc-d158-4c81-9e37-a7ae3f2979bb" />
+<img width="1603" height="626" alt="image" src="https://github.com/user-attachments/assets/53c396f9-2782-429a-8f3e-5df5c3bac8d7" />
 
 This is by far my first project made completely from Tutorials and Guides on YouTube however I made some of the changes by seeking ideas from 2 old hack club events i.e. highway and statis from where I gathered more ideas and easy techniques to do so.
 
