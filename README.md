@@ -16,7 +16,7 @@ USE ANY KEYCAPS AND ENCODER KNOB OF YOUR CHOICE xd!
 
 > Place the PCB on the desired spot on the Base part of the 3d printed case
 
-> Now close the case by putting 4 m2 screws near the poles in the case poles that get inserted in the spot in the bottom part of the case
+> Now close the case by putting 4 m2 screws near the poles in the top part  that get inserted in the spot in the bottom part of the case through heat inserts
 
 
 ## How to Upload Firmware
