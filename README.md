@@ -54,7 +54,9 @@ These modules are required to install the firmware and make it work
 **EC11 double press** — Switch between volume and brightness mode  
 **EC11 turn** — Adjust volume or brightness, depending on the selected mode  
 
-## Pricing And BOM
+## Known Issues
+
+Nothing till now , not in build stage
 
 ## Pricing And BOM
 
