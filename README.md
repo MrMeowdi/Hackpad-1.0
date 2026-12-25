@@ -10,8 +10,7 @@ I have done the code on VsCode from some of my knowledge and some of ChatGPT
 
 USE ANY KEYCAPS AND ENCODER KNOB OF YOUR CHOICE xd!
 
-OnShape Link - https://cad.onshape.com/documents/b1ec611dc6772ac32292398d/w/37e4840d6486f5e56528c9c8/e/79e65955be366fe52054e675?renderMode=0&uiState=6b2e052adbb37f8a31dcd22d
-
+OnShape Link - https://cad.onshape.com/documents/b1ec611dc6772ac32292398d/w/37e4840d6486f5e56528c9c8/e/79e65955be366fe52054e675?renderMode=0&uiState=6b2e1096dbb37f8a31dcefa6
 ## How To Assemble
 
 > Solder all components on the PCB board carefully at its place,  wiring diagram is also shown below  in images section, visit if necessary
